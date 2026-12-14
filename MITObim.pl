@@ -532,7 +532,7 @@ sub extract_backbone{
 	my $cmd;
 
 	if ($iteration<2){
-		$cmd = "$miraconvert -f maf -t fasta -P \"$platform_settings -CO:fnicpst=yes\" $maf tmp"
+		$cmd = "$miraconvert -f maf -t fasta -P \"-CO:fnic=yes $platform_settings\" $maf tmp"
 	}else{
 		$cmd = "$miraconvert -f maf -t fasta -y $min_contig_cov -x $min_len -P \"-CO:fnic=yes $platform_settings\" $maf tmp"
 	}
