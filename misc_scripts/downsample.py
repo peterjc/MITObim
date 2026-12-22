@@ -22,7 +22,7 @@ downsample.py -s 20 -r test.fastq.gz -r test2.fastq -r test3.fastq.gz > test.sub
 downsample.py -s 30 --interleave -r test_R1.fastq.gz -r test_R2.fastq.gz > test.interleaved.subsample_30.fastq
 
 # sample ~40 % of reads from three files, defining a seed for the random number generator, to allow replication of the process.
-downsample.py -s 20 --rand -421039 -r test.fastq.gz -r test2.fastq -r test3.fastq.gz > test.subsample_40.fastq
+downsample.py -s 40 --rand -421039 -r test.fastq.gz -r test2.fastq -r test3.fastq.gz > test.subsample_40.fastq
 
 # sample ~20 % of reads from two files, compressing results on the fly.
 downsample.py -s 20 -r test.fastq.gz -r test2.fastq | gzip > test.subsample_20.fastq.gz
@@ -54,7 +54,7 @@ def parse_arguments():
         downsample.py -s 30 --interleave -r test_R1.fastq.gz -r test_R2.fastq.gz
 
 	# sample ~40 % of reads from three files, defining a seed for the random number generator, to allow replication of the process.
-	downsample.py -s 20 --rand -421039 -r test.fastq.gz -r test2.fastq -r test3.fastq.gz > test.subsample_40.fastq
+	downsample.py -s 40 --rand -421039 -r test.fastq.gz -r test2.fastq -r test3.fastq.gz > test.subsample_40.fastq
 
 	# sample ~20 % of reads from two files, compressing results on the fly.
 	downsample.py -s 20 -r test.fastq.gz -r test2.fastq | gzip > test.subsample_20.fastq.gz
